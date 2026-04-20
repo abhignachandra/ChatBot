@@ -13,7 +13,7 @@ from langchain_core.messages import AIMessage, SystemMessage, HumanMessage
 model = ChatMistralAI(model="mistral-small-2506", temperature=0.3)
 
 # UI
-st.title("🤖 Pravarika Chatbot")
+st.title("🤖 Abhigna Chatbot")
 
 SYSTEM_PROMPT = "You are a helpful AI assistant."
 
